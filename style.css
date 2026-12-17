@@ -1,0 +1,91 @@
+*{
+    font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body{
+    margin: 0px;
+    padding-bottom: 100vh;
+}
+.main-header{
+    background-color: #07bbd3;
+    color: #ffffff;
+    text-align: center;
+    padding: 6px 20px;  
+    display: flex;
+    gap: 20px;
+}
+.main-header h1 {
+    font-size: 32px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.main-header p {
+    font-size: 16px;
+    margin: 0px;
+}
+nav{
+    margin-left: auto;
+}
+.list-style{
+    list-style: none;
+    text-align: right;
+    display: flex;
+    gap: 28px;
+}
+.list-style li a{
+  text-decoration: none;
+  color:#ffffff;
+  font-size: 20px;
+}
+.section-style{
+    padding: 20px 40px;
+}
+.cards-menu{
+    color:#00bfff;
+    text-align: center;
+    margin: 0px;
+}
+.text-center{
+    text-align: center;
+}
+.cards{
+    display: flex;
+    gap:20px;
+}
+.cards div{
+    padding: 20px;
+    border:1px solid #fbd0d0;
+    border-radius: 10px;
+}
+.cards h3{
+    color:#d93636;
+    margin: 0px;
+}
+.cards p{
+    font-size: 13px;
+    color: #625353;
+}
+.display-flex{
+    display: flex;
+    justify-content:space-between;
+    background-color: #8d8484;
+    border:1px solid #ad9c9c;
+    padding: 20px 84px;
+    color: #fff;
+}
+.footer-para{    
+    background-color: #625353;
+    padding: 20px 40px;
+    color: #fff;
+    margin: 0px;
+    text-align: center;
+}
+#menu,
+#about {
+    padding: 20px 40px;
+}
